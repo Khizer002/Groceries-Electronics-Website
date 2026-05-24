@@ -3,6 +3,7 @@ import Home from "./components/Home"
 import ProductCart from "./components/ProductCart"
 import ItemCart from "./components/ItemCart"
 import Checkout from "./components/Checkout"
+import Orders from "./components/Orders"
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <Route path="/product/:id" element={<ProductCart />} />
         <Route path="/cart" element={<ItemCart />} />
         <Route path="/checkout" element={<Checkout />} />
+        <Route path="/orders" element={<Orders />} />
       </Routes>
     </Router>
   )

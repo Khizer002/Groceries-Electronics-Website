@@ -110,10 +110,26 @@ const Checkout = () => {
             return
         }
 
-        // Clear the cart after successful order
+        const orderData = {
+            id: Date.now(),
+            customer: formData,
+            items: items,
+            total: finalTotal,
+            orderDate: new Date().toLocaleString()
+        }
+
+        const existingOrders = JSON.parse(
+            localStorage.getItem("orders") || "[]"
+        )
+
+        existingOrders.push(orderData)
+
+        localStorage.setItem("orders", JSON.stringify(existingOrders))
+
         dispatch(clearCart())
-        
+
         alert(`🎉 Order placed successfully!\n\nThank you ${formData.fullName}!\nYour order will be delivered to ${formData.city} soon.`)
+
         navigate('/')
     }
 

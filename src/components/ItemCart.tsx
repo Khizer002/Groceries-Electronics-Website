@@ -67,7 +67,7 @@ const ItemCart = () => {
                             <span className="logo-text">FreshMart</span>
                         </div>
                         <nav className="nav">
-                            <Link to="/" className="nav-link">Home</Link>
+                            <Link to="/Product" className="nav-link">Home</Link>
                             <Link to="/cart" className="cart-btn active">
                                 <span className="cart-icon">🛍️</span>
                                 Cart
@@ -83,7 +83,7 @@ const ItemCart = () => {
             {/* Breadcrumb */}
             <div className="breadcrumb">
                 <div className="container">
-                    <Link to="/" className="breadcrumb-link">Home</Link>
+                    <Link to="/Product" className="breadcrumb-link">Home</Link>
                     <span className="breadcrumb-separator">/</span>
                     <span className="breadcrumb-current">Shopping Cart</span>
                 </div>
@@ -182,7 +182,7 @@ const ItemCart = () => {
                                     Proceed to Checkout
                                 </button>
 
-                                <Link to="/" className="continue-shopping">
+                                <Link to="/Product" className="continue-shopping">
                                     ← Continue Shopping
                                 </Link>
                             </div>

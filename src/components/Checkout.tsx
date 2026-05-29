@@ -130,7 +130,7 @@ const Checkout = () => {
 
         alert(`🎉 Order placed successfully!\n\nThank you ${formData.fullName}!\nYour order will be delivered to ${formData.city} soon.`)
 
-        navigate('/')
+        navigate('/Product')
     }
 
     if (totalQuantity === 0) {
@@ -144,7 +144,7 @@ const Checkout = () => {
                                 <span className="logo-text">FreshMart</span>
                             </div>
                             <nav className="nav">
-                                <Link to="/" className="nav-link">Home</Link>
+                                <Link to="/Product" className="nav-link">Home</Link>
                                 <Link to="/cart" className="cart-btn">
                                     <span className="cart-icon">🛍️</span>
                                     Cart
@@ -187,7 +187,7 @@ const Checkout = () => {
                             <span className="logo-text">FreshMart</span>
                         </div>
                         <nav className="nav">
-                            <Link to="/" className="nav-link">Home</Link>
+                            <Link to="/Product" className="nav-link">Home</Link>
                             <Link to="/cart" className="cart-btn">
                                 <span className="cart-icon">🛍️</span>
                                 Cart
@@ -203,7 +203,7 @@ const Checkout = () => {
             {/* Breadcrumb */}
             <div className="breadcrumb">
                 <div className="container">
-                    <Link to="/" className="breadcrumb-link">Home</Link>
+                    <Link to="/Product" className="breadcrumb-link">Home</Link>
                     <span className="breadcrumb-separator">/</span>
                     <Link to="/cart" className="breadcrumb-link">Cart</Link>
                     <span className="breadcrumb-separator">/</span>

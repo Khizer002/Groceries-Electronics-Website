@@ -97,7 +97,7 @@ const Orders = () => {
                         </div>
 
                         <nav className="nav">
-                            <Link to="/" className="nav-link">
+                            <Link to="/Product" className="nav-link">
                                 Home
                             </Link>
 

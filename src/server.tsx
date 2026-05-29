@@ -2,23 +2,11 @@ import { createServer, Model } from "miragejs";
 import products from "./electronics.json";
 
 export function makeServer() {
-
   const server = createServer({
-
-    models: {
-      product: Model,
-    },
-
-    seeds(server) {
-      products.forEach((p) => {
-        server.create("product", p as any);
-      });
-    },
     routes() {
       this.namespace = "api";
-      this.get("/homeItems", (schema: any) => {
-        return schema.all("product");
-
+      this.get("/homeItems", () => {
+        return products;
       });
       this.get("/products", (schema: any) => {
         return schema.all("product");

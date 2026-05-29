@@ -22,7 +22,7 @@ const ItemCart = () => {
                                 <span className="logo-text">FreshMart</span>
                             </div>
                             <nav className="nav">
-                                <Link to="/" className="nav-link">Home</Link>
+                                <Link to="/Product" className="nav-link">Home</Link>
                                 <Link to="/cart" className="cart-btn">
                                     <span className="cart-icon">🛍️</span>
                                     Cart
@@ -39,7 +39,7 @@ const ItemCart = () => {
                             <span className="empty-cart-icon">🛒</span>
                             <h2>Your Cart is Empty</h2>
                             <p>Looks like you haven't added anything to your cart yet.</p>
-                            <Link to="/">
+                            <Link to="/Product">
                                 <button className="btn-primary">Start Shopping</button>
                             </Link>
                         </div>

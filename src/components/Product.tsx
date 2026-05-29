@@ -54,6 +54,7 @@ const ProductPage = () => {
                         </div>
                         <nav className="pg-nav">
                             <Link to="/" className="pg-nav-link active">Home</Link>
+                            <Link to="/orders" className="pg-nav-link">Admin</Link>
                             <Link to="/cart" className="pg-cart-btn">
                                 <span className="pg-cart-icon">🛍️</span>
                                 Cart

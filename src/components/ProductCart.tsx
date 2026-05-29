@@ -45,7 +45,7 @@ const ProductCart = () => {
                             <span className="logo-text">FreshMart</span>
                         </div>
                         <nav className="nav">
-                            <Link to="/" className="nav-link">Home</Link>
+                            <Link to="/Product" className="nav-link">Home</Link>
                             <Link to="/cart" className="cart-btn">
                                 <span className="cart-icon">🛍️</span>
                                 Cart

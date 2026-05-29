@@ -1,6 +1,6 @@
 # Groceries & Electronics Website 🛒
 
-A modern, fully responsive shopping website built with React and TypeScript. Browse groceries and electronics, manage your cart, and checkout — all with a clean UI and smooth animations.
+A modern, fully responsive shopping website built with React and TypeScript. Ladning page, Browse groceries and electronics, manage your cart, and checkout — all with a clean UI and smooth animations.
 
 🔗 **Live Demo:** [grocery-shopping-store.vercel.app](https://grocery-shopping-store.vercel.app)
 
@@ -89,6 +89,11 @@ npm run build      # Build for production
 npm run preview    # Preview production build
 npm run lint       # Run ESLint
 ```
+
+##ScreenShot
+
+<img width="1893" height="939" alt="image" src="https://github.com/user-attachments/assets/24c5f941-b660-4268-87c0-b6ae0f3e1b9d" />
+
 
 ## Author
 

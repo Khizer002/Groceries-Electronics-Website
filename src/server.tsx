@@ -1,6 +1,4 @@
-import { createServer
-    
- } from "miragejs";
+import { createServer } from "miragejs";
 import products from "./electronics.json";
 
 export function makeServer() {

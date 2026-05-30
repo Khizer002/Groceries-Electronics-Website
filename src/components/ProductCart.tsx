@@ -60,7 +60,7 @@ const ProductCart = () => {
 
             <div className="breadcrumb">
                 <div className="container">
-                    <Link to="/" className="breadcrumb-link">Home</Link>
+                    <Link to="/Product" className="breadcrumb-link">Home</Link>
                     <span className="breadcrumb-separator">/</span>
                     <span className="breadcrumb-current">Product Details</span>
                 </div>
